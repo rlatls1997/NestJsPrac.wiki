@@ -9,6 +9,11 @@ $ nest new project-name
 ```
 
 ## nestjs 파일 생성
+### entity-service-controller-dto 생성
+```
+$ nest g resource cats
+```
+
 ### controller 생성
 ```
 $ nest g controller cats
